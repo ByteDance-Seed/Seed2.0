@@ -3,22 +3,20 @@
 </div>
 
 <p align="center">
-🌐 <a href="https://seed.bytedance.com/seed1_8"> Homepage</a>&nbsp&nbsp | &nbsp&nbsp📄 <a href="./Seed-2.0-Modelcard.pdf">Paper</a>
+🌐 <a href="https://seed.bytedance.com/zh/seed2"> Homepage</a>&nbsp&nbsp | &nbsp&nbsp📄 <a href="./Seed2.0 Model Card.pdf">Paper</a>
 </p>
 
-Today, we are excited to introduce **Seed2.0** , developed to support generalized real-world agency. The model is designed to retain core LLM
-and VLM capabilities while extending them toward multi-turn interaction and task execution. Rather than introducing task-specific agent pipelines, Seed2.0 emphasizes integration of perception, reasoning, and action within a single model.
+Today, we are excited to introduce the **Seed2.0** series, a system-level optimization of our foundation models designed to support massive-scale production environments. Building on a 500x growth in daily token usage, the model is designed to retain core LLM and VLM capabilities while extending them toward complex task execution in the real world. The series emphasizes a balance between high-performance reasoning and cost-effective deployment through a flexible lineup of Pro, Lite, Mini, and Code models.
 
 ## Highlights
 
-- **Strong Base Capabilities.** Seed2.0 maintains competitive performance on standard LLM and VLM benchmarks, including reasoning, complex instruction following, knowledge coverage, and multimodal understanding. These capabilities provide the foundation for downstream agentic behavior.
-- **Unified Agentic Interaction and Multi-Step Execution.** Seed2.0 supports search, code generation and execution within a unified agentic interface. The model is designed to perform iterative decision making over multiple steps, where intermediate results from retrieval, code execution, and environment interaction inform subsequent actions. Search capabilities enable information gathering and evidence synthesis from external sources, while code-centric execution supports structured computation, program modification, and tool orchestration. Native visual perception further allows the model to interpret and interact with visual interfaces—such as screenshots, documents, charts, and videos—enabling direct operation in software environments when programmatic APIs are unavailable.
-- **Latency- and Cost-Aware Inference.** Interactive deployment introduces constraints on response time and computational overhead, particularly for multimodal and long-context inputs. Seed2.0 provides configurable thinking modes to balance inference depth and latency, and incorporates optimized visual encoding to reduce token consumption for image and video inputs.
-- **Evaluation Aligned with Practical Use.** Model development and validation are guided by a combination of public benchmarks and internal evaluations derived from high-value application domains. These evaluations span foundational capabilities, multimodal understanding, and agentic workflows, enabling assessment across a range of realistic usage patterns.
+- **State-of-the-Art Multimodal Understanding.** Seed2.0 delivers top-tier performance in visual, spatial, and motion reasoning. The model demonstrates leading capabilities on benchmarks such as MMSIBench, MotionBench, and VideoMME. It features enhanced temporal perception for video, enabling stable analysis of dynamic environments, real-time flow analysis, and interactive guidance for scenarios requiring active feedback.
+- **Enhanced Reasoning and Long-Horizon Execution.** The model significantly strengthens multi-turn instruction following, tool usage, and structured output stability. It excels in complex reasoning tasks—including STEM and Math benchmarks (IMO, FrontierSci)—and is optimized for agentic workflows. Seed2.0 supports iterative "plan-act-reflect" cycles, allowing it to autonomously handle deep research, data synthesis, and continuous tool orchestration over long contexts.
+- **Latency- and Cost-Aware Inference.** Addressing the constraints of interactive deployment, the series provides tiered options to balance inference depth and latency. Despite delivering performance on par with top-tier industry models, Seed2.0 reduces token costs by approximately one order of magnitude, making massive-scale reasoning and long-context agent operations economically viable.
 
 ## Notice
 
-**Call for Bad Cases:** If you have encountered any cases where the model performs poorly, we would greatly appreciate it if you could share them in [the issue](https://github.com/ByteDance-Seed/Seed-2.0/issues).
+**Call for Bad Cases:** If you have encountered any cases where the model performs poorly, we would greatly appreciate it if you could share them in [the issue](https://github.com/ByteDance-Seed/Seed2.0/issues).
 
 ## Seed2.0 Cookbook
 
