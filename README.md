@@ -3,7 +3,7 @@
 </div>
 
 <p align="center">
-🌐 <a href="https://seed.bytedance.com/zh/seed2"> Homepage</a>&nbsp&nbsp | &nbsp&nbsp📄 <a href="./Seed2.0 Model Card.pdf">Paper</a>
+🌐 <a href="https://seed.bytedance.com/zh/seed2"> Homepage</a>&nbsp&nbsp | &nbsp&nbsp📄 <a href="./Seed2.0 Model Card.pdf">ModelCard</a>
 </p>
 
 Today, we are excited to introduce the **Seed2.0** series, a system-level optimization of our foundation models designed to support massive-scale production environments. Building on a 500x growth in daily token usage, the model is designed to retain core LLM and VLM capabilities while extending them toward complex task execution in the real world. The series emphasizes a balance between high-performance reasoning and cost-effective deployment through a flexible lineup of Pro, Lite, Mini, and Code models.
