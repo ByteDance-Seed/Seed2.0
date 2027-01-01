@@ -28,7 +28,7 @@ The Seed2.0 cookbook is designed to help you start using the Seed2.0 API with di
 - [x] Cookbook for [Search Agents](./Search)
 - [x] Cookbook for [Multimodal Search Agents](./MM-Search)
 - [x] Cookbook for [MCP Tool Use Agents](./MCP)
-- [x] Cookbook for [Thinking with Images Agents](./Thinking_with_Images)
+- [x] Cookbook for [Thinking with Images Agents](./Thinking_with_images)
 - [x] Cookbook for [2D Grounding](./Grounding)
 - [x] Cookbook for [3D Understanding](./3D-Understanding)
 - [x] Cookbook for [Video Understanding](./Video)
